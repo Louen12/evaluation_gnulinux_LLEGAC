@@ -319,8 +319,8 @@ sudo nano /etc/fail2ban/jail.d/authapp.local
     logpath = /var/log/authapp.log
 
     maxretry = 5
-    findtime = 120
-    bantime = 600
+    findtime = 100
+    bantime = 1000
 
     banaction = nftables-multiport
     port = http,https
